@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.zip
 nltk_data/
+cloudflared.exe
