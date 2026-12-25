@@ -1,0 +1,24 @@
+{
+  "model_name": "Support Vector Machine",
+  "model_type": "Classical ML",
+  "selection_basis": "Highest F1 on the existing test split",
+  "label_mapping": {
+    "0": "Legitimate",
+    "1": "Phishing"
+  },
+  "input": "Raw email text, cleaned using clean_email_text",
+  "python_version": "3.13.16",
+  "model_file": "model.joblib",
+  "preprocessor_file": "tfidf_vectorizer.joblib",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "nltk": "3.9.1",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0"
+  }
+}
